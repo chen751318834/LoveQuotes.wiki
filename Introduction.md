@@ -7,5 +7,5 @@ Quotes is an app for quotes. You can record those valuable things in a well-orga
 
 
 
-If you encounter any problems during the game, please contact me by email or issue issues to github. My email address is:
+Please contact me by email or issue issues to github  if you have any problems during the use of the app. My email address is:
 [d4e1ha@yeah.net](d4e1ha@yeah.net)
