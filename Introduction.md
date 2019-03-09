@@ -1,4 +1,4 @@
-# LoveQuotes to Me
+# OnlyQuotes
 
 When reading, we often see some excellent expressions or celebrity quotes. Whenever you encounter a scene that requires these sentences, you will find that you have not had time to record it. You may have forgotten them and you will not find them for a while. 
 
